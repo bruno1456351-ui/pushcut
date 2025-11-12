@@ -1,0 +1,14 @@
+{
+  "name": "pushcut-deposito-norax",
+  "version": "1.0.0",
+  "description": "Servidor Node.js para enviar notificações Pushcut quando um depósito é aprovado na Norax.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  }
+}
